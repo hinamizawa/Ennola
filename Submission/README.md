@@ -2,7 +2,7 @@
 
 **Ideal Classes of Order $2^n$ in a Family of Totally Real Cubic Fields and Rational Points on Associated Elliptic Curves**, Junyu Lu. Prepared for Publicationes Mathematicae Debrecen; checked on 26 October 2026.
 
-This README describes the exported package. Its 18-page manuscript uses the unmodified journal class and the `draft` option shown in the journal's example. The author's abstract is unchanged. Hyperlinks are disabled by draft mode; references and citations resolve normally. The separate 13-page `amsart` version remains in the working project.
+This README describes the exported package. Its 23-page manuscript uses the unmodified journal class and the `draft` option shown in the journal's example. The author's title and abstract are unchanged. Hyperlinks are disabled by draft mode; references and citations resolve normally. The separate 17-page `amsart` version remains in the working project.
 
 The package contains:
 
@@ -13,7 +13,7 @@ The package contains:
 - `scripts/magma-online.py` and the successful historical record under `build/online-magma/`: reproducible inputs, response and execution settings for the 2 October 2026 run. The public-calculator run was not repeated when preparing this package; its original evidence is preserved.
 - `manifest.json`: sizes and SHA-256 hashes of all supplied files except the manifest itself.
 
-The manuscript presents mathematical proofs with explicit finite calculations. It contains no software-dependent exact-rank examples. The optional code checks arithmetic in those proofs; the mathematical arguments and cited theorems do not depend on running it. Unfinished development experiments are excluded from this package.
+The manuscript presents mathematical proofs with explicit finite calculations. The optional Magma program checks the earlier squareclass, Pell and elliptic-curve calculations. The six residue tests for ordinary order 15 and narrow order 30 appear in Table 1, with their moduli, roots and logarithm bases.
 
 The [journal's author instructions](https://publi.math.unideb.hu/for-authors) were checked on 26 October 2026. Initial submission uses the PDF; the source files are also prepared here. The cover letter carries the AI disclosure; `Computations/finite-verification.md` records the author's confirmation of licensed local software use. The manuscript's proofs are independent of software output. The cover letter retains the author's confirmed statement that the manuscript is unpublished and not under consideration elsewhere. Other submission attestations have not been inferred, and no email or journal submission has been made.
 

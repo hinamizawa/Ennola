@@ -1,10 +1,10 @@
 # Mathematical scope and manuscript status
 
-Mathematical status checked on 26 October 2026 against the [manuscript](Draft/ennola-squareclasses.tex), titled **Ideal Classes of Order $2^n$ in a Family of Totally Real Cubic Fields and Rational Points on Associated Elliptic Curves**. The dated [final submission check](Submission/submission-check-2026-10-26.md) distinguishes the whole-manuscript audit from the subsequent preparation of files. The audit found no substantive mathematical defect; it does not certify priority or guarantee the absence of errors.
+The [manuscript](Draft/ennola-squareclasses.tex) is titled **Ideal Classes of Order $2^n$ in a Family of Totally Real Cubic Fields and Rational Points on Associated Elliptic Curves**. The [26 October 2026 check](Submission/submission-check-2026-10-26.md) covers the earlier whole-manuscript audit. On 27 November the ordinary and narrow order results were integrated into §3 and Appendix A. The [integration assessment](Review/2026-11-27-ideal-class-integration.md) and [verification record](build/manuscript-integration-2026-11-27/candidate-verification.json) cover these additions.
 
 ## Objects and conventions
 
-For integers $a\geq3$, the defining polynomial is $f_a(X)=X^3+(a-1)X^2-aX-1$. The largest root is $\theta$, and $K_a=\mathbb Q(\theta)$ is a totally real, non-Galois cubic field. The polynomial discriminant is $(a^2+3a-1)^2-32$; it must not be confused with the field discriminant. Ideal classes are ordinary classes of the maximal order, including when $\mathbb Z[\theta]$ is nonmaximal. The associated curve is $E_a:y^2=x(x+1)(x-a)+1$, with $N_{K_a/\mathbb Q}(x+\theta)=x(x+1)(x-a)+1$. The manuscript distinguishes this field norm from the positive absolute norm of an ideal.
+For integers $a\geq3$, the defining polynomial is $f_a(X)=X^3+(a-1)X^2-aX-1$. The largest root is $\theta$, and $K_a=\mathbb Q(\theta)$ is a totally real, non-Galois cubic field. The polynomial discriminant is $(a^2+3a-1)^2-32$; it must not be confused with the field discriminant. Ordinary and narrow classes are taken in the maximal order, including when $\mathbb Z[\theta]$ is nonmaximal. The associated curve is $E_a:y^2=x(x+1)(x-a)+1$, with $N_{K_a/\mathbb Q}(x+\theta)=x(x+1)(x-a)+1$. The manuscript distinguishes this field norm from the positive absolute norm of an ideal.
 
 ## Claims in the draft
 
@@ -12,6 +12,8 @@ For integers $a\geq3$, the defining polynomial is $f_a(X)=X^3+(a-1)X^2-aX-1$. Th
 | --- | --- |
 | Unit squareclasses | The four positive-norm unit squareclasses are represented by $1,\theta,\theta-1,\theta(\theta-1)$. The paper attributes this to Ennola and recalls Louboutin's proof. It does not assume the fundamental-unit conjecture. |
 | Prescribed prime class | For every prime $\ell\geq5$ and $n\geq2$, an explicit prime above $\ell$ has exact order $2^n$. The formula for $\ell=137$ differs from the general formula. |
+| Ordinary and narrow orders of $(m,\theta+1)$ | For $a=(m^N+3)/2$, odd $m\geq3$ and $N\geq1$, the ideal $I=(m,\theta+1)$ has norm $m$ and $I^N=(\theta+1)$. Its ordinary order $d$ divides $N$ with $N/d$ odd, and its narrow order is $2d$. For powers of two $d=N$ for every $m$. For even $N$, the narrow-to-ordinary surjection is nonsplit and induces an isomorphism modulo squares. |
+| Odd parts of the class order | For any fixed finite set of allowed odd prime divisors of $N$, only finitely many pairs $(m,N)$ can have $d<N$. The proof gives no numerical cutoff. Constructible congruences certify individual progressions, including the worked $N=15$ example. |
 | Nonmaximal defining orders | For $a_n=(5^{2^n}-73)/12$ and $n\equiv13\pmod{110}$, the index is divisible by $23$. |
 | Four points | If $a\equiv30$ or $34\pmod{52}$ and $u^2=12a+73$, $v^2=240a+4321$ with $u,v>0$, the four specified points are independent modulo torsion and generate a subgroup saturated at two. |
 | Two ideal classes | The four-point hypotheses together with $137\nmid u$ and $\gcd(v,23\cdot2503)=1$ yield two independent ordinary ideal classes of order two and an explicit unramified biquadratic extension. |

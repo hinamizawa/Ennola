@@ -64,7 +64,7 @@ We study a family of totally real cubic fields considered by Ennola in connectio
 \]
 and put $K_a=\Q(\theta)$. This choice fixes the real embedding in which both $\theta$ and $\theta-1$ are positive. The polynomial $f_a(X)$ is irreducible, has three real roots, and has positive nonsquare discriminant $(a^2+3a-1)^2-32$. Thus $K_a$ is a totally real, non-Galois cubic field.
 
-Ennola conjectured that $\theta$ and $\theta-1$ form a fundamental system of units of the maximal order; see \cite{Ennola1991,Louboutin2017,ChoiKim2025}. We require only the known description of the units of $K_a$ modulo squares, so our results do not depend on this conjecture. We write $\Cl(K_a)$ for the ordinary ideal class group of the maximal order $\mathcal O_{K_a}$. The same squareclasses control principal ideal powers and the independence of rational points on
+Ennola conjectured that $\theta$ and $\theta-1$ form a fundamental system of units of the maximal order $\mathcal O_{K_a}$; see \cite{Ennola1991,Louboutin2017,ChoiKim2025}. We use the known unit squareclasses. For odd primes $p$ we prove the required independence modulo $p$th powers directly, without assuming the conjecture. The squareclasses also control the independence of rational points on
 \begin{equation}\label{eq:elliptic}
   E_a:\quad y^2=x(x+1)(x-a)+1.
 \end{equation}
@@ -73,7 +73,7 @@ For $x\in\Q$, the connection is the identity
   \Nm_{K_a/\Q}(x+\theta)=x(x+1)(x-a)+1.
 \end{equation}
 
-We use the following notation and conventions. For a number field $L$, $\Nm_{L/\Q}$ denotes the field norm. For a nonzero integral ideal $\mathfrak c\subset\mathcal O_L$, set $\Nm\mathfrak c=\#(\mathcal O_L/\mathfrak c)$, and extend this norm multiplicatively to nonzero fractional ideals. Brackets denote element squareclasses in $K_a^\times/K_a^{\times2}$ or ideal classes in $\Cl(K_a)$, according to the argument. Finite-place valuations are normalized to have value one on a uniformizer. The point at infinity is the identity $O$ of $E_a$.
+We write $\Cl(K_a)$ for the ordinary ideal class group of $\mathcal O_{K_a}$. The narrow class group $\Cl^+(K_a)$ is the group of fractional ideals modulo principal ideals with a totally positive generator. For a fractional ideal $I$, write $[I]$ and $[I]^+$ for its ordinary and narrow classes. For a number field $L$, $\Nm_{L/\Q}$ denotes the field norm. For a nonzero integral ideal $\mathfrak c\subset\mathcal O_L$, set $\Nm\mathfrak c=\#(\mathcal O_L/\mathfrak c)$, and extend this norm multiplicatively to nonzero fractional ideals. Brackets around an element denote its squareclass unless another power is specified. Finite-place valuations are normalized to have value one on a uniformizer. The point at infinity is the identity $O$ of $E_a$.
 
 Our first result prescribes both the rational prime and the exact order of a prime ideal class.
 
@@ -101,6 +101,8 @@ Our first result prescribes both the rational prime and the exact order of a pri
 \end{samepage}
 
 The change of linear form at $137$ is needed for the stated prime-ideal construction; see Remark~\ref{rem:137}. The order $\Z[\theta]$ need not be maximal. Proposition~\ref{prop:nonmaximal} gives an explicit infinite sequence where it is not.
+
+Theorem~\ref{thm:narrow-orders} compares ordinary and narrow orders for a second ideal. Put $a=(m^N+3)/2$, where $m\geq3$ is odd. The ideal $(m,\theta+1)\mathcal O_{K_a}$ has norm $m$. Its ordinary and narrow orders are $N$ and $2N$ for every such $m$ when $N$ is a power of two, and for all but finitely many such $m$ for each fixed $N\geq1$. Proposition~\ref{prop:residue-progression} gives congruences that certify these orders for individual primes $m$.
 
 \begin{theorem}\label{thm:four-points}
   Suppose that $a\geq3$ with $a\equiv30$ or $34\pmod{52}$. If there are positive integers $u,v$ satisfying
@@ -135,7 +137,7 @@ Proposition~\ref{prop:rank-five-rational} gives infinitely many rational paramet
 
 Ennola determined the unit squareclasses and constructed the unramified quadratic extension $K_a(\sqrt{\theta(\theta-1)})/K_a$ for $a\equiv2\pmod4$; he also obtained families with class-group $2$-rank at least two for sufficiently large admissible parameters \cite[Propositions 3.3 and 6.1, Theorem 6.1]{Ennola1991}. We recall Louboutin's short proof of the squareclass result \cite[Lemma 6]{Louboutin2017} and, under our ideal-class hypotheses, construct a second, linearly disjoint unramified quadratic extension in Corollary~\ref{cor:hilbert}.
 
-Lee \cite[Theorem 1.1]{Lee2010} constructs ideal classes of any prescribed order in infinitely many fields of the same cubic family, written using $\rho=1/(\theta-1)$ and parameter $a+1$. Theorem~\ref{thm:prescribed-prime} prescribes the rational prime and gives explicit formulas for a prime ideal above it whose class has exact order $2^n$, without assuming $\mathcal O_{K_a}=\Z[\theta]$.
+Lee \cite[Theorem 1.1 and \S2]{Lee2010} uses Nakano's power-residue criterion to construct ordinary ideal classes of any prescribed order in infinitely many fields of the same family, written using $\rho=1/(\theta-1)$ and parameter $a+1$. Louboutin \cite[Theorem 10]{Louboutin2001} records the norm of $1+2\rho=(\theta+1)/(\theta-1)$, an associate of our generator. Leutbecher and Martinet \cite[Theorem 4.3.1 and Remark 4.3.3]{LeutbecherMartinet1982} studied splitting of the map from the narrow to the ordinary class group, and Ennola \cite[Proposition 3.3]{Ennola1991} showed that its kernel has order two. Theorem~\ref{thm:narrow-orders} identifies an ideal of specified norm whose power represents the nontrivial kernel element. For the finiteness assertion we use Levin's theorem on integral points of bounded degree \cite{Levin2016}. The use of radical covers and integral points in class-group constructions also occurs in \cite[\S2 and Theorem 3.2]{Levin2007}.
 
 Washington \cite[\S3, Theorem 1]{Washington1987} related elliptic-curve ranks to ideal classes in simplest cubic fields; see also \cite{Duquesne2001,Laoudi2006}. For related elliptic curves, Walsh gives a Pell construction of rank at least three for sufficiently large parameters under auxiliary irreducibility hypotheses \cite[Theorem 1.1]{Walsh2023}, and a four-point construction with computational evidence of independence \cite[\S2, Type III]{Walsh2024}. We prove four-point independence and saturation at two under explicit square and congruence conditions, classify the resulting Pell parameters, and obtain five independent sections after a genus-one base change.
 
@@ -323,6 +325,94 @@ Louboutin's bound \cite[Theorem 10]{Louboutin2001} gives the same deduction for 
   \end{align*}
   This monic equation makes $\xi$ integral, while the basis $1,\theta,\theta^2$ shows that $\xi\notin\Z[\theta]$ and $23\xi\in\Z[\theta]$. This proves the index assertion. Theorem~\ref{thm:prescribed-prime} gives unbounded class orders along the progression, so finitely many fields cannot account for it.
 \end{proof}
+
+\subsection*{Ordinary and narrow ideal class orders}
+
+The element $\theta+1$ has opposite signs at the two negative roots of $f_a$. This determines the $2$-part of the order of the following ideal. To determine the odd part we study $\theta+1$ together with the units $\theta$ and $\theta-1$ modulo $p$th powers.
+
+\begin{theorem}\label{thm:narrow-orders}
+  Let $N\geq1$, let $m\geq3$ be odd, and put $a=(m^N+3)/2$. The ideal $I=(m,\theta+1)\mathcal O_{K_a}$ satisfies
+  \[
+    \Nm I=m,\qquad I^N=(\theta+1).
+  \]
+  If $m$ is prime, then $I$ is prime. If $d$ and $d^+$ are the orders of $[I]$ and $[I]^+$, then $d\mid N$, $N/d$ is odd, and $d^+=2d$. In particular, $(d,d^+)=(N,2N)$ for every such $m$ when $N=2^n$ with $n\geq0$, and for all but finitely many such $m$ for each fixed $N$. If $N$ is even, the surjection $\Cl^+(K_a)\to\Cl(K_a)$ is nonsplit and induces an isomorphism on the quotients by squares.
+\end{theorem}
+
+To study odd powers at varying parameters, solve $f_{(U^s+3)/2}(x)=0$ for $U^s$. This gives the curve
+\begin{equation}\label{eq:radical-parameter}
+  U^s=R(x),\qquad R(x)=-\frac{(x+1)(2x^2-x-2)}{x(x-1)}.
+\end{equation}
+Write $C_s$ for its smooth projective model. We use the following calculation both over $\overline{\Q}$ and over finite fields after extending the constants.
+
+\begin{lemma}\label{lem:generic-powers}
+  Let $s\geq1$ and let $k$ be algebraically closed of characteristic zero or of characteristic prime to $34s$. Then $k(C_s)/k(x)$ is cyclic of degree $s$. For each prime $p\mid s$, the classes of $x,x-1,x+1$ are independent in $k(C_s)^\times/k(C_s)^{\times p}$.
+\end{lemma}
+
+\begin{proof}
+  The quadratic $2x^2-x-2$ has discriminant $17$ and values $-2,-1,1$ at $0,1,-1$. Either root $\beta$ is therefore a simple zero of $R$ distinct from these three points. Thus $Z^s-R(x)$ is Eisenstein at $\beta$. The $s$th roots of unity lie in $k$, giving cyclicity. If $g=x^i(x-1)^j(x+1)^h$ becomes a $p$th power in $k(C_s)$ and is not one in $k(x)$, then adjoining a $p$th root of $g$ gives the unique degree-$p$ subfield $k(x)(R^{1/p})$. By Kummer theory, $g=R^t b^p$ for some $b\in k(x)^\times$ and $1\leq t<p$. Taking the valuation at $\beta$ gives $0\equiv t\pmod p$. Hence $g$ was already a $p$th power in $k(x)$. Its valuations at $0,1,-1$ give $p\mid i,j,h$, respectively.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:narrow-orders}]
+  Put $\eta=-1-\theta$. Its monic minimal polynomial is $F(X)=-f_a(-1-X)$, and
+  \[
+    \Nm_{K_a/\Q}(\eta)=m^N,\qquad 2F'(0)=1-3m^N.
+  \]
+  Thus $F'(0)$ is a unit at every prime dividing $m$. Lemma~\ref{lem:local-power}, applied to $\eta$ with $D=1$ and $c=0$, gives both ideal identities in the maximal order.
+
+  By Lemma~\ref{lem:units} and the unit $-1$, every unit has equal signs at the two negative-root embeddings. Since $\theta+1$ has opposite signs there, $(\theta+1)$ has no totally positive generator. Its narrow class $\kappa$ therefore generates the kernel of $\Cl^+(K_a)\to\Cl(K_a)$, which has order two by \cite[Proposition 3.3]{Ennola1991}. Write $g=[I]^+$. Then $g^N=\kappa$, while the image of $g$ has order $d\mid N$. It follows that $d^+=2d$ and $g^d=\kappa$. Thus $N/d$ is odd, proving $d=N$ when $N$ is a power of two. For even $N$, $\kappa=(g^{N/2})^2$. A splitting would give a retraction onto $\langle\kappa\rangle$ fixing $\kappa$, whereas every homomorphism to this group kills squares. The kernel is contained in the squares, so the induced map on the quotients by squares is an isomorphism.
+
+  It remains to control each odd prime $p\mid N$. If $v_p(d)<v_p(N)$, then $d\mid N/p$. Writing $I^{N/p}=(\gamma)$ gives $\theta+1=\varepsilon\gamma^p$ for a unit $\varepsilon$. The unit group modulo $p$th powers has dimension two over $\F_p$ by Dirichlet's unit theorem, since $K_a$ is totally real cubic. It injects into $K_a^\times/K_a^{\times p}$, as a $p$th root of a unit in $K_a$ is a unit by its finite valuations. If $\theta,\theta-1,\theta+1$ have independent classes, the first two give a basis of the unit quotient and the third excludes the displayed factorization. Hence a loss in the $p$-part forces a nonzero relation on these three classes.
+
+  Put $u=m^{N/p}$, so $a=(u^p+3)/2$. For $0\leq i,j,h<p$ not all zero, put $b(x)=x^i(x-1)^j(x+1)^h$. Let $Y$ be the smooth projective curve obtained by adjoining $z$ with $z^p=b(x)$ to $\Q(C_p)$. Lemma~\ref{lem:generic-powers} makes $Y$ geometrically integral of degree $p$ over $C_p$. We count the geometric poles of $U$ on $Y$. The simple poles $0,1,\infty$ of $R$ each have a single point above them on $C_p$, with ramification index $p$ by \eqref{eq:radical-parameter}. These are precisely the poles of $U$. At each one the valuation of $b(x)$ is divisible by $p$. Removing a $p$th power of a uniformizer leaves a unit with $p$ distinct $p$th roots in the completed local field over $\overline{\Q}$, by Hensel's lemma. Each of the three points therefore splits into $p$ points on $Y$.
+
+  The complement of these $3p$ poles is affine and finite over the affine $U$-line. Its coordinate ring has finitely many generators integral over $\Q[U]$. Clearing the rational denominators in their monic equations gives a fixed finite set of places $S$, including the real place, such that points with integral $U$ are $S$-integral in their fields of definition. A relation $b(\theta)=z^p$ in $K_a$ gives such a point $(u,\theta,z)$ of degree at most three. It lies on the smooth affine model because $u,z$ are nonzero, $\theta\notin\{0,1,-1\}$, and the two defining equations have nonzero partial derivatives in $U$ and $z$, respectively. Levin's bounded-degree integral-points theorem \cite{Levin2016} gives finiteness when the number of geometric points at infinity exceeds twice the degree bound. Here $3p>2\cdot3$. Taking the union over the finitely many triples gives a finite set $B_p$ of integers $u\geq3$ at which such a relation can occur. For fixed $N$, only finitely many $m$ have $m^{N/p}\in B_p$ for some odd $p\mid N$. This proves the remaining assertion.
+\end{proof}
+
+\begin{corollary}\label{cor:finite-support}
+  Fix a finite set of odd primes $S$. Among all pairs $(m,N)$ in Theorem~\ref{thm:narrow-orders} for which every odd prime divisor of $N$ belongs to $S$, only finitely many have $d<N$. In particular, for fixed odd primes $\ell$ and $p$, the prime ideal $(\ell,\theta+1)$ in the field with $a=(\ell^{p^e}+3)/2$ has ordinary order $p^e$ and narrow order $2p^e$ for every sufficiently large $e$.
+\end{corollary}
+
+\begin{proof}
+  Any exceptional pair has $m^{N/p}=u\in B_p$ for some $p\in S$. For fixed $p,u$ there are only finitely many such pairs, since $m\geq3$ bounds $N/p$ by $\log u/\log 3$. For $m=\ell$ the ideal is prime by its norm.
+\end{proof}
+
+The finiteness proof gives no numerical bound for the exceptional parameters. The following congruences give a way to verify the orders for a given progression.
+
+\begin{proposition}\label{prop:residue-progression}
+  Fix $N\geq1$ and a reduced residue class modulo $q\geq1$. One can construct a reduced class modulo a multiple of $\operatorname{lcm}(2,q)$ consisting of odd integers in the given class, such that every $m\geq3$ in the new class gives ordinary and narrow orders $N,2N$ in Theorem~\ref{thm:narrow-orders}. The prime values of $m$ give prime ideals of norm $m$ in infinitely many pairwise nonisomorphic fields.
+\end{proposition}
+
+\begin{proof}
+  For each odd $p\mid N$, choose three distinct primes $r\equiv1\pmod p$ away from $2\cdot17Nq$ and all previous choices. For each $r$ we seek a nonzero residue $m_r$ and a root $x_r$ of $f_{(m_r^N+3)/2}$ modulo $r$ at which $x_r,x_r-1,x_r+1$ are nonzero and the polynomial discriminant is nonzero. Take the classes of the three elements in $\F_r^\times/\F_r^{\times p}$ and identify this cyclic group with $\F_p$ by choosing a generator. Appendix~\ref{app:residue-choices} shows that every prescribed row of three classes occurs for all sufficiently large such $r$. Thus the choices can be found by finite search, prescribing the three coordinate vectors for each $p$.
+
+  For $m\equiv m_r\pmod r$, the root $x_r$ gives a prime of $\mathcal O_{K_a}$ with residue field $\F_r$ and $\theta\equiv x_r$ there, since $r\nmid\operatorname{disc}(f_a)$. Any $p$th-power relation among $\theta,\theta-1,\theta+1$ reduces at this prime, since all three elements and any $p$th root of their product with integer exponents are local units. Its exponent vector is orthogonal to each of the three rows. Any three independent rows thus exclude every nonzero relation. The Chinese remainder theorem combines these nonzero residues with the original class and odd parity into a reduced class. The proof of Theorem~\ref{thm:narrow-orders} now gives $d=N$ throughout it. Dirichlet's theorem gives infinitely many prime values of $m$. These give distinct $a$ for fixed $N$, and only finitely many such $a$ can give one field, by the unit-equation argument in the proof of Proposition~\ref{prop:subsequence}.
+\end{proof}
+
+For $N=15$, Table~\ref{tab:order-fifteen} gives a choice of rows. Here $a_r=(m_r^{15}+3)/2$ in $\F_r$, and $x_r$ is a root of $f_{a_r}$. The last column gives the discrete logarithms of the $(r-1)/p$th powers of $x_r,x_r-1,x_r+1$ to the base $2^{(r-1)/p}$, which has order $p$ in each row.
+
+\begin{table}[ht]
+  \centering
+  \begin{tabular}{rrrrrc}
+    \toprule
+    $p$ & $r$ & $m_r$ & $x_r$ & $d_{a_r}\bmod r$ & logarithms \\
+    \midrule
+    3 &  7 & 3 &  5 &  5 & $(1,2,0)$ \\
+    3 & 13 & 1 &  7 & 10 & $(2,2,0)$ \\
+    3 & 19 & 5 &  9 &  7 & $(2,0,2)$ \\
+    5 & 11 & 2 &  6 & 10 & $(4,4,2)$ \\
+    5 & 41 & 1 & 14 &  8 & $(0,1,2)$ \\
+    5 & 61 & 2 & 17 & 32 & $(2,4,3)$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Residue tests for an ideal of ordinary order $15$ and narrow order $30$.}
+  \label{tab:order-fifteen}
+\end{table}
+
+The two determinants are $-4$ and $-8$, both congruent to $2$ modulo the corresponding $p$. The six residues and odd parity give $m\equiv24\,752\,521\pmod{95\,133\,038}$. In particular, $m=1\,356\,615\,053$ gives a prime ideal of norm $m$ and orders $15$ and $30$.
+
+\begin{remark}
+  The prime $\mathfrak p$ in Theorem~\ref{thm:prescribed-prime} has narrow order $N$. Indeed, $D\theta-D+1$ has signs $(-,-,+)$, so $\theta(D\theta-D+1)$ is a totally positive generator of $\mathfrak p^N$. The construction with $D=4$ gives points on $E_a$ in Corollary~\ref{cor:three-points}. In Theorem~\ref{thm:narrow-orders}, the value at $x=1$ on the right of \eqref{eq:elliptic} is $-m^N$. For even $N$, put $w=m^{N/2}$. Then $(-1,w)$ lies on the quadratic twist $Y^2=f_a(X)$, on the nonidentity real component since $-1$ lies between the two smaller roots. This point has infinite order, since irreducibility of $f_a$ gives trivial rational $2$-torsion and all odd-order torsion lies in the identity component. Moreover $w^2=2a-3$ is incompatible with the square condition $u^2=12a+73$ of Theorem~\ref{thm:four-points}. Together they give $u^2-6w^2=91$. Reducing modulo $7$ forces $7\mid u,w$, contrary to $49\nmid91$.
+\end{remark}
 
 \section{Four points and two ideal classes}
 
@@ -601,9 +691,25 @@ On $Z\ne0$ put $u=U/Z$, $v=V/Z$, $w=W/Z$, and $a=(u^2-73)/12$. The second equati
 For integers $a$, the first square condition gives $u^2\equiv1\pmod{12}$. After changing the sign of $u$ if necessary, write $u=6s+1$; then $a=3s^2+s-6$. This raises the question whether there are infinitely many integers $s$ with $3s^2+s-6\geq3$ for which $\rank E_{3s^2+s-6}(\Q)\geq5$.
 
 
+\clearpage
+\appendix
+\section{Choosing the auxiliary primes}\label{app:residue-choices}
+
+We prove the existence assertion used in Proposition~\ref{prop:residue-progression}. Fix an odd prime $p\mid N$ and a prime $r\equiv1\pmod p$ with $r\nmid34N$. Choose representatives $c_1,c_2,c_3\in\F_r^\times$ of the desired three classes in $\F_r^\times/\F_r^{\times p}$. Adjoin to the function field of $C_N$ over $\F_r$ the three radicals
+\[
+  z_1^p=x/c_1,\qquad z_2^p=(x-1)/c_2,\qquad z_3^p=(x+1)/c_3.
+\]
+Over $\overline{\F}_r$ the constants $c_i$ are $p$th powers, and Lemma~\ref{lem:generic-powers} gives three independent classes. By Kummer theory the smooth projective model of this cover is geometrically integral of degree $D=Np^3$ over the $x$-line. It is tamely ramified, with possible branch points only at the three zeros and three poles of $R$. Riemann--Hurwitz therefore gives $2g-2\leq-2D+6(D-1)$, or $g\leq2D-2$.
+
+Discard the points over these six values. To ensure $r\nmid d_a$ at the specialization, \eqref{eq:discriminant} gives
+\[
+  16d_{(t+3)/2}=H(t),\qquad H(t)=(t^2+12t+23)^2-512.
+\]
+The four possible zeros of $H$ have at most twelve preimages under $R$, which has degree three. In total at most $18D$ geometric points have been discarded. By the Hasse--Weil bound the curve has at least $r+1-2g\sqrt r$ rational points. Thus $r+1-(4D-4)\sqrt r>18D$ suffices for every choice of the $c_i$. At a remaining rational point, $U$ and $x$ specialize to $m_r\in\F_r^\times$ and $x_r\in\F_r$. Equation~\eqref{eq:radical-parameter} gives $f_{(m_r^N+3)/2}(x_r)=0$, and the three radical equations give the prescribed row. Dirichlet's theorem supplies arbitrarily large primes $r\equiv1\pmod p$ outside the finite set already used.
+
 % \section*{Use of AI-assisted tools}
 
-% OpenAI Codex (GPT-6) was used to assist with a mathematical audit of the completed manuscript, to prepare scripts for exact algebraic checks, to check references, and to polish the exposition. The results and proofs were developed before this use of AI. The author retains responsibility for the mathematical content, references, and final text.
+% OpenAI Codex (GPT-6) assisted with proof checking, exact arithmetic, references, and exposition. It also helped develop the deduction of finiteness of the exceptional parameters from Levin's theorem. The author retains responsibility for the mathematical content, references, and final text.
 
 
 \bibliographystyle{alpha}

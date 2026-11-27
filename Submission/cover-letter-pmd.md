@@ -1,4 +1,4 @@
-26 October 2026
+27 November 2026
 
 Editors
 
@@ -12,11 +12,11 @@ The paper studies ideal classes and rational points through squareclasses in Enn
 
 The same squareclass obstructions give four independent points on associated elliptic curves and, under additional explicit coprimality conditions, two independent ideal classes of order two. A Pell equation describes all parameters satisfying the square and congruence conditions. A further genus-one base change gives five independent sections and infinitely many geometrically nonisomorphic rational fibres of rank at least five.
 
-The arguments develop and apply established results on units, local squareclasses, and specialization. The paper emphasizes explicit constructions and their proofs, and its connection between cubic class groups and elliptic curves is intended for readers interested in algebraic number theory and Diophantine equations.
+A second construction gives an ideal of odd norm m with ordinary order N and narrow order 2N. It works for every odd m at least 3 when N is a power of two, and for all but finitely many such m for each fixed positive integer N. Explicit congruences give examples, including a prime ideal of ordinary order 15 and narrow order 30.
 
 The manuscript is unpublished and is not under consideration elsewhere.
 
-I used OpenAI Codex (GPT-6) for mathematical auditing, reference checking, and editorial polishing. The results and proofs were developed before this use of AI. I retain responsibility for the mathematical content, references, and final text.
+I used OpenAI Codex (GPT-6) to check proofs, arithmetic, and references and to edit the exposition. It also helped develop the deduction of finiteness of the exceptional parameters from Levin's theorem on integral points of bounded degree. I retain responsibility for the mathematical content, references, and final text.
 
 
 Thank you for considering the manuscript.

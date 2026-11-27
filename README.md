@@ -33,7 +33,9 @@ Global and project `AGENTS.md` files are layered by Codex's [instruction discove
 
 ## Recorded submission checks
 
-The [final submission check of 26 October 2026](Submission/submission-check-2026-10-26.md) records the whole-manuscript audit, source checks, exact finite verification, and the subsequent synchronization of the title, address and supporting materials. The current builds have 18 journal pages and 13 `amsart` pages. The abstract, authoring bibliography and journal class are preserved.
+The 27 November 2026 revision adds the ordinary and narrow orders of $(m,\theta+1)$ in §3 and the construction of congruence conditions in Appendix A. The two current layouts have 23 journal pages and 17 `amsart` pages. [Mathematical scope](PROJECT_KNOWLEDGE.md) · [Source record](sources.json)
+
+The [final submission check of 26 October 2026](Submission/submission-check-2026-10-26.md) records the whole-manuscript audit, source checks, exact finite verification, and synchronization of the title, address and supporting materials for the earlier 18-page journal and 13-page author versions.
 
 The [submission check of 13 October 2026](Submission/submission-check-2026-10-13.md) records source preservation, journal requirements, native builds, page inspection and export consistency. Its outputs had 19 journal pages and 13 `amsart` pages. These are dated results, not validation of later edits.
 

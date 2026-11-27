@@ -69,6 +69,51 @@
   ],
   "review_runs": [
     {
+      "id": "ordinary-and-narrow-orders-2026-11-27",
+      "reviewed_on": "2026-11-27",
+      "manuscript": "Draft/ennola-squareclasses.tex",
+      "scope": "Integration of the marked ideal of norm m, its ordinary and narrow orders, the finite set of exceptional parameters, and the explicit residue progression. Source comparisons and exact tests concern these additions.",
+      "input_manuscript_sha256": "43CC1F3B7ABBEC4334401B1F9CF207BD912E28595804F31CC935875A17388785",
+      "manuscript_sha256": "E0921FDB23F715407ECCA5893CB393283A24EBCC8294D8038D49335CB5899BB4",
+      "submission_manuscript_sha256": "9962488E588BCFB6FC83FA4995128521F80D896146AB049AD1C99924D67B77EA",
+      "integration_assessment": "Review/2026-11-27-ideal-class-integration.md",
+      "verification_record": "build/manuscript-integration-2026-11-27/candidate-verification.json",
+      "delivery_record": "build/manuscript-integration-2026-11-27/delivery.json",
+      "sources_used": [
+        {
+          "id": "Levin2016",
+          "doi": "10.1112/S0010437X15007708",
+          "url": "https://arxiv.org/abs/1402.2346v1",
+          "existing_library_path": "../Shared/Articles/Levin - Integral points of bounded degree on affine curves (2014, arXiv v1).pdf",
+          "sha256": "087415D966F7521706514D7EA0D13E517FE1C3B407A51AFAD0213B99580A29A6",
+          "reading_scope": "Author's arXiv v1, Theorem 1.3 and the paragraph following it on page 2. Checked the smooth affine hypothesis, degree bound and geometric points at infinity. Applied with degree 3 and 3p poles. Cambridge supplied the published metadata for Compositio Mathematica 152 (2016), 754-768."
+        },
+        {
+          "id": "Levin2007",
+          "doi": "10.5802/jtnb.598",
+          "url": "https://www.numdam.org/item/10.5802/jtnb.598.pdf",
+          "existing_library_path": "../Shared/Articles/Levin - Ideal class groups, Hilbert's irreducibility theorem, and integral points of bounded degree on curves (2007).pdf",
+          "sha256": "34859266900062AB622BDE6E3AB0426FAC16DFC0E71E57DEE0DBAE91E1D92164",
+          "reading_scope": "Published article, Section 2, pp. 488-489, and Theorem 3.2, p. 496. Cited as precedent for combining radical covers and integral points in class-group constructions. The numerical statement of that theorem is specific to its own family."
+        },
+        {
+          "id": "LeutbecherMartinet1982",
+          "url": "https://www.numdam.org/item/AST_1982__94__87_0/",
+          "existing_library_path": "../Shared/Articles/Leutbecher and Martinet - Lenstras constant and Euclidean number fields (1982).pdf",
+          "sha256": "0DC1AB1B57EC7E50CADBC708B5063A19959DBC4F86B478643FBCEAD704D6BFDC",
+          "reading_scope": "Published Theorem 4.3.1(iii)-(iv), pp. 100-101, and Remark 4.3.3, p. 102. Compared narrow class numbers and the splitting question using their T=a+3. Martinet's erratum was checked in the power-of-two assessment."
+        },
+        {
+          "id": "Ennola1991, Lee2010, Louboutin2001, Louboutin2017",
+          "reading_scope": "Ennola Proposition 3.3(ii)-(iii), p. 109, for signature rank and the order-two narrow kernel. Lee Theorem 1.1 and Section 2, pp. 38-40, for the ordinary cyclic subgroup and use of Nakano's residue tests. Louboutin 2001, Theorem 10, p. 422, for the signed norm of an associate; Louboutin 2017, Lemma 6, p. 157, for the unit squareclasses."
+        },
+        {
+          "id": "classical-cover-and-progression-inputs",
+          "reading_scope": "Kummer correspondence, MIT 18.785 (2019), Lecture 20, Theorem 20.11. Riemann-Hurwitz in the tame case, Stacks Project, Tag 0C1B. Hasse-Weil for smooth projective geometrically integral curves, Klingler, Weil conjectures, Corollary 4.6.3, p. 26. Dirichlet's theorem, Kedlaya's 18.785 notes, Theorem 3. Infinitude of isomorphism classes uses the manuscript's existing application of Silverman, Theorem IX.4.1."
+        }
+      ]
+    },
+    {
       "id": "terminology-and-lemma31-2026-10-26",
       "reviewed_on": "2026-10-26",
       "manuscript": "Draft/ennola-squareclasses.tex",
